@@ -2,6 +2,8 @@
 
 A tui application for a contact form
 
+<img width="300" src="https://raw.githubusercontent.com/adamcurzon/learning-textual/refs/heads/main/docs/preview.png">
+
 ## Setup
 ```bash
 python3 -m venv /venv
